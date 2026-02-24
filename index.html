@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Macondo&family=BBH+Bartle" rel="stylesheet">
+
+</head>
+<body>
+    <div class="container">
+        <h1><u>Tip Calculator</u></h1>
+        <img src="pooh-removebg-preview (1).png" alt="pooh_img">
+        <br><br>
+        <p>Enter the bill amount and Tip amount to calculate the Total amount to be paid</p>
+        <label for="bill-amt">Bill Amount:</label>
+        <input id="bill-amt" type="number" name="bill-amt" class="bill-amt"/>
+        <br><br>
+        <label for="tip-amt">Tip Amount:</label>
+        <input id="tip-amt" type="number" name="tip-amt" class="tip-amt"/>
+        <br><br>
+        <button onclick="calc_amt()" class="calc">Calculate </button>
+        <br>
+        <h3 class="h3tag">Total amount you need to pay : </h3>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
